@@ -1,10 +1,10 @@
 Welcome to the Tiny Edit wiki!
 
-
-[[embed url=https://www.youtube.com/watch?v=hJDvKud8RWs]]
-
+This tool in Action:
+https://www.youtube.com/watch?v=hJDvKud8RWs
 
 How to install:
+
 
 
 
